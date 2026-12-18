@@ -5,6 +5,10 @@ One button to rule them all.
 Lord of the Buttons is an Android app that starts and stops video on many phones with one press.
 The app is for band sessions where many phones record the same take.
 
+<img src="docs/screenshot.png" alt="The app screen with the ring button and two camera phones in the Nazguls list" width="320">
+
+The screenshot shows the remote phone with two camera phones that have a connection.
+
 ## How it works
 
 The app makes one Android phone a Bluetooth Low Energy shutter remote.

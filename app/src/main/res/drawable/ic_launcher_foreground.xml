@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A gold ring around a red record button with an eye slit. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Glow behind the ring -->
+    <path android:pathData="M23,54a31,31 0 1,0 62,0a31,31 0 1,0 -62,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="54"
+                android:gradientRadius="31">
+                <item android:offset="0.55" android:color="#88FF6A00" />
+                <item android:offset="1" android:color="#00FF6A00" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Gold ring -->
+    <path
+        android:pathData="M32,54a22,22 0 1,0 44,0a22,22 0 1,0 -44,0"
+        android:strokeWidth="7">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="34"
+                android:startY="32"
+                android:endX="74"
+                android:endY="76">
+                <item android:offset="0" android:color="#FFF2A8" />
+                <item android:offset="0.45" android:color="#D4AF37" />
+                <item android:offset="1" android:color="#7A5A0C" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Record button -->
+    <path android:pathData="M42,54a12,12 0 1,0 24,0a12,12 0 1,0 -24,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="54"
+                android:gradientRadius="12">
+                <item android:offset="0" android:color="#FFB300" />
+                <item android:offset="0.6" android:color="#E02A12" />
+                <item android:offset="1" android:color="#7A0C05" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Eye slit -->
+    <path
+        android:fillColor="#1A0500"
+        android:pathData="M54,44C57.5,50 57.5,58 54,64C50.500,58 50.500,50 54,44Z" />
+</vector>
